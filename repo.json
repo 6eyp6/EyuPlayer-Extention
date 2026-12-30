@@ -27,6 +27,20 @@
         "tracksUrl": "https://wolhex.com/api/wolyship/tracks",
         "cdnBaseUrl": "https://cdn.wolhex.com"
       }
+    },
+    {
+      "id": "audius",
+      "name": "Audius Trendler",
+      "description": "Açık & ücretsiz bağımsız müzik akışı",
+      "type": "track_feed",
+      "logoUrl": "https://audius.co/favicons/apple-touch-icon.png",
+      "endpoint": "https://discoveryprovider.audius.co/v1/tracks/trending?limit=30&app_name=EyuPlayer",
+      "fields": {
+        "title": "title",
+        "artist": "user.name",
+        "url": "stream.url",
+        "cover": "artwork.480x480"
+      }
     }
   ]
 }
