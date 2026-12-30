@@ -1,0 +1,32 @@
+{
+  "name": "EyuPlayer Kaynak Deposu",
+  "plugins": [
+    {
+      "id": "muud",
+      "name": "Muud",
+      "description": "Editör listeleri ve haftalık keşif",
+      "type": "grouped_catalog",
+      "logoUrl": "https://www.muud.com.tr/favicon/apple-touch-icon.png",
+      "config": {
+        "groupsUrl": "https://www.muud.com.tr/api/rest/external/v10/professional-playlists",
+        "playlistUrl": "https://www.muud.com.tr/api/rest/external/v20/playlist"
+      }
+    },
+    {
+      "id": "wolhex",
+      "name": "Wolhex",
+      "description": "Wolyship müzik arşivi",
+      "type": "track_feed",
+      "logoUrl": "https://wolhex.com/icon.png",
+      "auth": {
+        "type": "webview_cookie",
+        "loginUrl": "https://wolhex.com/login",
+        "cookieDomain": "https://wolhex.com"
+      },
+      "config": {
+        "tracksUrl": "https://wolhex.com/api/wolyship/tracks",
+        "cdnBaseUrl": "https://cdn.wolhex.com"
+      }
+    }
+  ]
+}
